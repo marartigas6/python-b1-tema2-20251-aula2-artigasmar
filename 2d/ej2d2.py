@@ -68,6 +68,21 @@ Exemple:
 
 def calculate_max_and_min(list_numbers):
     # Write here your code
+    if len(list_numbers) == 0:
+        raise ValueError
+    else:
+        max = list_numbers[0]
+        min = list_numbers[0]
+        for number in list_numbers:
+            if type(number) == str:
+                raise TypeError
+            elif number > max:
+                max = number
+            elif number < min:
+                min = number
+    print(f"Min: {min}, Max: {max}")
+    return min, max
+
     pass
 
 

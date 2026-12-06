@@ -67,11 +67,15 @@ Sortida:
 
 def tax_calculation_group_1(value: int):
     # Write here your code
+    tax = (19*value)/100
+    return tax
     pass
 
 
 def tax_calculation_global(value: int):
     # Write here your code
+    tax= (24*value)/100
+    return tax
     pass
 
 

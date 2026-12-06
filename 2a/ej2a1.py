@@ -52,23 +52,38 @@ Exemple:
 
 def sum_even_numbers_in_list_while(list_numbers):
     # Write here your code
+    sum = 0
+    while len(list_numbers) > 0:
+        if list_numbers[0] % 2 == 0:
+            sum += list_numbers[0]
+        list_numbers = list_numbers[1:]
+    return sum
     pass
 
 
 def sum_even_numbers_in_list_for(list_numbers):
     # Write here your code
+    sum = 0
+    for number in list_numbers:
+        if number % 2 == 0:
+            sum += number
+    return sum
     pass
 
 
 def sum_even_numbers_in_list_do_while(list_numbers):
     # Write here your code
+    sum = 0
+    while True:
+        if list_numbers[0] % 2 == 0:
+                sum += list_numbers[0]
+        list_numbers = list_numbers[1:]
+        if len(list_numbers) == 0:
+            break
+    return sum
     pass
 
 
 # Si quieres probar tu código, descomenta las siguientes líneas y ejecuta el script
 # Si vols provar el teu codi, descomenta les línies següents i executa l'script
-
-# shopping_list = [10, 449, 33, 44, 188, 640]
-# print(sum_even_numbers_in_list_while(shopping_list))
-# print(sum_even_numbers_in_list_for(shopping_list))
-# print(sum_even_numbers_in_list_do_while(shopping_list))
+#

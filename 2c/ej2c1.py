@@ -51,6 +51,13 @@ Exemple:
 
 def convert_to_integer(string):
     # Write here your code
+    try:
+        enter = int(string)
+        return enter
+    except ValueError:
+        return 'The string cannot be converted to an integer'
+    except:
+        return 'An unexpected error has occurred:'
     pass
 
 
